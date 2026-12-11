@@ -202,4 +202,5 @@ color("#CCCCCC")
 end_fill()
 
 hideturtle()
+# getscreen().getcanvas().postscript(file="vimlogo.eps")
 done()
